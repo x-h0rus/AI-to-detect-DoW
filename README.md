@@ -1,4 +1,4 @@
-# DoS Attack Detection in Serverless Systems
+# DoW Attack Detection in Serverless Systems
 
 This project implements and compares machine learning models to detect Denial of Wallet (DoW) attacks in serverless computing environments. The study compares the performance of Decision Trees vs Neural Networks for cybersecurity threat detection.
 
